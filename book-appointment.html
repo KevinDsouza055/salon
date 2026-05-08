@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Book Appointment — LUMINA Salon</title>
+<meta name="description" content="Reserve your private appointment at LUMINA Salon.">
+<link rel="stylesheet" href="css/style.css"></head><body>
+
+<section class="page-hero" style="padding-bottom:0">
+  <div class="wrap">
+    <span class="eyebrow">Reservations</span>
+    <h1 style="margin-top:24px">Reserve <em class="italic-serif">your visit.</em></h1>
+    <p>A four-step booking, considered as carefully as the appointment itself.</p>
+  </div>
+</section>
+
+<section style="padding-top:48px">
+  <div class="wrap">
+    <div class="book-shell" data-booking>
+      <aside class="book-aside">
+        <div>
+          <span class="eyebrow" style="color:var(--gold-soft)">Booking</span>
+          <h2 style="margin-top:18px">A few quiet steps.</h2>
+          <p style="margin-top:18px">We confirm every reservation by hand within two hours.</p>
+        </div>
+        <div class="steps">
+          <div class="step active" data-step="1"><span class="dot">1</span><span class="lbl">Service</span></div>
+          <div class="step" data-step="2"><span class="dot">2</span><span class="lbl">Date & Time</span></div>
+          <div class="step" data-step="3"><span class="dot">3</span><span class="lbl">Your Details</span></div>
+          <div class="step" data-step="4"><span class="dot">4</span><span class="lbl">Review</span></div>
+        </div>
+      </aside>
+      <div class="book-form-shell book-main">
+        <div>
+          <div class="book-step active" data-step="1">
+            <h3>Choose your service</h3><p class="lead">Select the experience you'd like to reserve.</p>
+            <div class="svc-cards">
+              <div class="svc-card" data-name="Signature Cut" data-price="220"><h5>Signature Cut</h5><div class="meta">90 min</div><div class="price">$220</div></div>
+              <div class="svc-card" data-name="Hand-Painted Highlights" data-price="420"><h5>Hand-Painted Highlights</h5><div class="meta">3 hr</div><div class="price">$420</div></div>
+              <div class="svc-card" data-name="Single-Process Color" data-price="220"><h5>Single-Process Color</h5><div class="meta">2 hr</div><div class="price">$220</div></div>
+              <div class="svc-card" data-name="Lumina Signature Facial" data-price="280"><h5>Signature Facial</h5><div class="meta">75 min</div><div class="price">$280</div></div>
+              <div class="svc-card" data-name="Bridal Trial" data-price="380"><h5>Bridal Trial</h5><div class="meta">2 hr</div><div class="price">$380</div></div>
+              <div class="svc-card" data-name="Soft Glam Makeup" data-price="180"><h5>Soft Glam Makeup</h5><div class="meta">60 min</div><div class="price">$180</div></div>
+            </div>
+          </div>
+          <div class="book-step" data-step="2">
+            <h3>Pick a date & time</h3><p class="lead">Sundays reserved for private bookings.</p>
+            <div class="cal-head"><button data-prev-month aria-label="Previous"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg></button><h4 class="cal-title"></h4><button data-next-month aria-label="Next"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg></button></div>
+            <div class="cal"></div>
+            <div style="margin-top:32px"><span class="eyebrow">Available Times</span><div class="slots"></div></div>
+          </div>
+          <div class="book-step" data-step="3">
+            <h3>Your details</h3><p class="lead">We'll only use these to confirm your visit.</p>
+            <div class="fld--row"><div class="fld"><label>Name</label><input name="name" type="text" required></div><div class="fld"><label>Phone</label><input name="phone" type="tel" required></div></div>
+            <div class="fld"><label>Email</label><input name="email" type="email" required></div>
+            <div class="fld"><label>Notes for your stylist</label><textarea name="notes" rows="3" placeholder="Anything we should know?"></textarea></div>
+          </div>
+          <div class="book-step" data-step="4">
+            <h3>Review your reservation</h3><p class="lead">A confirmation email will follow within minutes.</p>
+            <div class="review"></div>
+          </div>
+        </div>
+        <div class="book-nav">
+          <button class="btn btn--ghost" data-prev style="visibility:hidden"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg><span>Back</span></button>
+          <button class="btn" data-next><span>Continue</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg></button>
+        </div>
+      </div>
+      <div class="book-success" style="grid-column:1/-1;padding:80px">
+        <svg viewBox="0 0 100 100" fill="none"><circle cx="50" cy="50" r="46" stroke="#C9A96E" stroke-width="2"/><path d="M30 52l14 14 26-30" stroke="#C9A96E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <h2>Beautifully booked.</h2><p style="max-width:42ch;margin:0 auto">We're holding your reservation. A confirmation has been sent and we'll be in touch within two hours.</p>
+        <div class="summary"></div>
+        <a href="index.html" class="btn"><span>Return Home</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="js/partials.js"></script><script src="js/main.js"></script><script src="js/booking.js"></script>
+</body></html>
