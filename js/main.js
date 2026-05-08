@@ -74,7 +74,16 @@
       gsap.to(el, { y: '0%', duration: 1.2, delay: 0.2 + i*0.1, ease: 'power3.out' });
     });
     gsap.from('.hero-meta > *', { y: 30, opacity: 0, stagger: .1, delay: .9, duration: .9, ease: 'power3.out' });
-    gsap.from('.nav', { y: -40, opacity: 0, duration: 1, delay: .2, ease: 'power3.out' });
+    
+    // Entrance animation for nav - clearProps ensures CSS classes can take over scroll behavior
+    gsap.from('.nav', { 
+      y: -40, 
+      opacity: 0, 
+      duration: 1, 
+      delay: .2, 
+      ease: 'power3.out',
+      onComplete: () => gsap.set('.nav', { clearProps: "all" })
+    });
 
     // Hero parallax
     gsap.to('.hero-bg', { yPercent: 18, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
